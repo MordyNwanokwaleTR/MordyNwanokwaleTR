@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @MordyNwanokwaleTR
-- 👀 I’m interested in cryptocurrencies and decentralized finance
-- 🌱 I’m currently learning aws
 - 📫 You can reach me on Teams or mordy.nwanokwale@tr.com
 
 <!---
